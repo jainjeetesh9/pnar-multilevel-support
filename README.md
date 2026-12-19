@@ -21,8 +21,8 @@ FP-Growth, fixed-threshold MLMS and IMLMS, and an equal-budget random search.
 pip install -r requirements.txt
 ```
 
-Tested with Python [TO FILL: version] and pymoo [TO FILL], mlxtend [TO FILL], numpy [TO FILL], scipy [TO FILL],
-pandas [TO FILL] (run `pip list` to read these).
+Tested with Python [Tested with Python 3.14 on Windows] and pymoo [pymoo 0.6.2], mlxtend [mlxtend 0.25.0], numpy [numpy 2.5.5], scipy [scipy 1.18.1],
+pandas [pandas 3.1.2.] (run `pip list` to read these).
 
 ## Data
 
@@ -59,7 +59,16 @@ python dataset_stats.py ./fimi/chess.dat 3000 40
 ```
 
 NSGA-II and random search take minutes to hours per dataset (chess is the slowest); timings in the paper come from
-[TO FILL: your computer].
+[Device Name	DESKTOP-TPEGG73
+Processor	Intel(R) Core(TM) i3-6100 CPU @ 3.70GHz   3.70 GHz
+Installed RAM	4.00 GB
+Storage	466 GB HDD WDC WD5000AZLX-08K2TA0, 119 GB SSD Aarvex 128GB SSD
+Graphics Card	Intel(R) HD Graphics 530 (128 MB)
+Device ID	7A87C135-5FD5-45B8-BC35-2401E441F0FC
+Product ID	00330-80000-00000-AA823
+System Type	64-bit operating system, x64-based processor
+Pen and touch	No pen or touch input is available for this display
+].
 
 ## Notes
 
