@@ -4,7 +4,7 @@ Code for the experiments in the accompanying paper: multi-level minimum supports
 validity filter for positive and negative rules, and an optional NSGA-II search over the thresholds, compared with
 FP-Growth, fixed-threshold MLMS and IMLMS, and an equal-budget random search.
 
-[TO FILL: author names, affiliation, paper title and link once available, licence (for example MIT).]
+[Jeetesh Kumar Jain, Assistant Professor, link to be added after publication, licence  MIT.]
 
 ## Files
 
